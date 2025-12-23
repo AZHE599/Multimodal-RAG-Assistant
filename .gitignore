@@ -1,0 +1,15 @@
+# 忽略本地环境配置与缓存文件（避免敏感信息泄露）
+.env
+*.env
+
+# IDE 与缓存
+.idea/
+__pycache__/
+
+# LangGraph/运行缓存
+.langgraph_api/
+
+# Jupyter 检查点
+.ipynb_checkpoints/
+
+

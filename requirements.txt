@@ -1,0 +1,21 @@
+# 统一依赖列表（整合 MarkDown Agent 多模态 RAG + PaddleOCR PDF 转 MarkDown）
+#
+# 说明：
+# - 当前两个子项目的 requirements.txt 内容完全一致，这里直接统一为根目录依赖
+# - 如需新增依赖，建议只修改本文件，子目录下的 requirements.txt 可逐步废弃
+
+pydantic
+python-dotenv
+langgraph
+langchain-core
+langchain-deepseek
+langchain-tavily
+langsmith
+langchain-openai
+langchain-text-splitters
+langchain-community
+faiss-cpu
+langgraph_supervisor
+graphrag
+
+
